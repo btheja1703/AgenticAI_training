@@ -18,7 +18,7 @@ unstructured
 langchain-unstructured
 
 langchain-pinecone
-pinecone-client
+
 
 # unstructured
 # langchain-pinecone

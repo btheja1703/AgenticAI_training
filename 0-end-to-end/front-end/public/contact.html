@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Agentic RAG</title>
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" rel="stylesheet">
+    <link href="/css/custom.css" rel="stylesheet">
+</head>
+<body>
+    <div class="page">
+        <header class="navbar navbar-expand-md navbar-dark bg-primary d-print-none">
+            <div class="container-xl">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <h1 class="navbar-brand navbar-brand-autodark d-none-navbar-horizontal pe-0 pe-md-3">
+                    <a href="/"><i class="ti ti-brain icon me-2"></i>Agentic RAG</a>
+                </h1>
+                <div class="navbar-nav flex-row order-md-last">
+                    <a href="/chat" class="btn btn-white btn-sm"><i class="ti ti-message-circle icon me-1"></i>Start Chat</a>
+                </div>
+                <div class="collapse navbar-collapse" id="navbar-menu">
+                    <div class="d-flex flex-column flex-md-row flex-fill align-items-stretch align-items-md-center">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a class="nav-link" href="/"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-home icon"></i></span><span class="nav-link-title">Home</span></a></li>
+                            <li class="nav-item"><a class="nav-link" href="/about"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-info-circle icon"></i></span><span class="nav-link-title">About Us</span></a></li>
+                            <li class="nav-item"><a class="nav-link" href="/chat"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-message-circle icon"></i></span><span class="nav-link-title">Chat</span></a></li>
+                            <li class="nav-item active"><a class="nav-link" href="/contact"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-mail icon"></i></span><span class="nav-link-title">Contact</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="page-wrapper">
+            <div class="page-header d-print-none">
+                <div class="container-xl">
+                    <div class="row g-2 align-items-center">
+                        <div class="col"><h2 class="page-title">Contact Us</h2></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="page-body">
+                <div class="container-xl">
+                    <div class="row row-cards">
+                        <div class="col-lg-8">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3 class="card-title">Get in Touch</h3>
+                                </div>
+                                <div class="card-body">
+                                    <form id="contactForm">
+                                        <div class="mb-3">
+                                            <label class="form-label required">Name</label>
+                                            <input type="text" class="form-control" name="name" placeholder="Your name" required>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label required">Email</label>
+                                            <input type="email" class="form-control" name="email" placeholder="your@email.com" required>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label">Subject</label>
+                                            <input type="text" class="form-control" name="subject" placeholder="Subject">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label required">Message</label>
+                                            <textarea class="form-control" name="message" rows="6" placeholder="Your message..." required></textarea>
+                                        </div>
+                                        <div class="form-footer">
+                                            <button type="submit" class="btn btn-primary">
+                                                <i class="ti ti-send icon me-2"></i>
+                                                Send Message
+                                            </button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4">
+                            <div class="card mb-3">
+                                <div class="card-header">
+                                    <h3 class="card-title">Contact Information</h3>
+                                </div>
+                                <div class="card-body">
+                                    <div class="datagrid">
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title">
+                                                <i class="ti ti-mail text-primary me-2"></i>Email
+                                            </div>
+                                            <div class="datagrid-content">
+                                                <a href="mailto:info@agenticrag.com">info@agenticrag.com</a>
+                                            </div>
+                                        </div>
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title">
+                                                <i class="ti ti-brand-github text-primary me-2"></i>GitHub
+                                            </div>
+                                            <div class="datagrid-content">
+                                                <a href="https://github.com" target="_blank">github.com/agenticrag</a>
+                                            </div>
+                                        </div>
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title">
+                                                <i class="ti ti-clock text-primary me-2"></i>Response Time
+                                            </div>
+                                            <div class="datagrid-content">
+                                                Within 24 hours
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3 class="card-title">Support</h3>
+                                </div>
+                                <div class="card-body">
+                                    <p class="text-muted">For technical support and inquiries:</p>
+                                    <ul class="list-unstyled space-y">
+                                        <li><i class="ti ti-check text-success me-2"></i>API Documentation</li>
+                                        <li><i class="ti ti-check text-success me-2"></i>Integration Help</li>
+                                        <li><i class="ti ti-check text-success me-2"></i>Bug Reports</li>
+                                        <li><i class="ti ti-check text-success me-2"></i>Feature Requests</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="footer footer-transparent d-print-none mt-auto">
+                <div class="container-xl">
+                    <div class="row text-center align-items-center">
+                        <div class="col-12 col-lg-auto mt-3 mt-lg-0">
+                            <ul class="list-inline list-inline-dots mb-0">
+                                <li class="list-inline-item">Copyright &copy; 2025 Agentic RAG</li>
+                                <li class="list-inline-item"><a href="https://github.com" class="link-secondary" target="_blank"><i class="ti ti-brand-github icon"></i> GitHub</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! This is a demo form. In production, this would send your message to our team.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

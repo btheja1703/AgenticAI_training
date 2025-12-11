@@ -1,0 +1,18 @@
+services:
+  agentic-rag-frontend:
+    image: mm-agentic-rag-front-end
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agentic-rag-frontend
+    ports:
+      - "56000:56000"
+    env_file:
+      - .env.docker
+    restart: unless-stopped
+    networks:
+      - agentic-rag-network
+
+networks:
+  agentic-rag-network:
+    driver: bridge

@@ -1,0 +1,46 @@
+# Agentic RAG Requirements
+# Python 3.12+ compatible
+
+# Core LangChain
+langchain==0.3.27
+langchain-community==0.3.31
+langchain-core==0.3.80
+langchain-openai==0.3.35
+langchain-text-splitters==0.3.11
+langgraph==1.0.1
+langgraph-checkpoint==3.0.1
+langgraph-prebuilt==1.0.1
+
+# OpenAI
+openai==2.9.0
+
+# Vector Store
+faiss-cpu==1.13.1
+
+# Embeddings
+tiktoken==0.12.0
+
+# Web & Document Loading
+beautifulsoup4==4.14.3
+requests==2.32.5
+
+# Search APIs
+google-search-results==2.4.2
+wikipedia==1.4.0
+arxiv==2.3.1
+
+# Environment & Configuration
+python-dotenv==1.2.1
+
+# Utilities
+pydantic==2.12.5
+pydantic-settings==2.12.0
+
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==14.1
+
+# Monitoring
+prometheus-client==0.21.1
+

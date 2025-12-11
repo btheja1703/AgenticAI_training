@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Agentic RAG</title>
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" rel="stylesheet">
+    <link href="/css/custom.css" rel="stylesheet">
+</head>
+<body>
+    <div class="page">
+        <header class="navbar navbar-expand-md navbar-dark bg-primary d-print-none">
+            <div class="container-xl">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <h1 class="navbar-brand navbar-brand-autodark d-none-navbar-horizontal pe-0 pe-md-3">
+                    <a href="/"><i class="ti ti-brain icon me-2"></i>Agentic RAG</a>
+                </h1>
+                <div class="navbar-nav flex-row order-md-last">
+                    <a href="/chat" class="btn btn-white btn-sm"><i class="ti ti-message-circle icon me-1"></i>Start Chat</a>
+                </div>
+                <div class="collapse navbar-collapse" id="navbar-menu">
+                    <div class="d-flex flex-column flex-md-row flex-fill align-items-stretch align-items-md-center">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a class="nav-link" href="/"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-home icon"></i></span><span class="nav-link-title">Home</span></a></li>
+                            <li class="nav-item active"><a class="nav-link" href="/about"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-info-circle icon"></i></span><span class="nav-link-title">About Us</span></a></li>
+                            <li class="nav-item"><a class="nav-link" href="/chat"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-message-circle icon"></i></span><span class="nav-link-title">Chat</span></a></li>
+                            <li class="nav-item"><a class="nav-link" href="/contact"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-mail icon"></i></span><span class="nav-link-title">Contact</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="page-wrapper">
+            <div class="page-header d-print-none">
+                <div class="container-xl">
+                    <div class="row g-2 align-items-center">
+                        <div class="col"><h2 class="page-title">About Agentic RAG</h2></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="page-body">
+                <div class="container-xl">
+                    <div class="row row-cards">
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h2 class="mb-4">What is Agentic RAG?</h2>
+                                    <p class="text-muted fs-4">
+                                        Agentic RAG is an advanced Retrieval-Augmented Generation system that combines the power of Large Language Models 
+                                        with intelligent tool orchestration. Our system uses a ReAct (Reasoning + Acting) agent that can dynamically 
+                                        select and utilize multiple tools to provide accurate, contextual, and up-to-date responses.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><h3 class="card-title">Key Features</h3></div>
+                                <div class="card-body">
+                                    <div class="datagrid">
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title"><i class="ti ti-robot text-primary me-2"></i>Intelligent Agent</div>
+                                            <div class="datagrid-content">ReAct-based reasoning for optimal tool selection</div>
+                                        </div>
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title"><i class="ti ti-tools text-primary me-2"></i>Multi-Tool Support</div>
+                                            <div class="datagrid-content">Google Search, Wikipedia, ArXiv, Document Retrieval</div>
+                                        </div>
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title"><i class="ti ti-bolt text-primary me-2"></i>Real-time Streaming</div>
+                                            <div class="datagrid-content">WebSocket-based streaming responses</div>
+                                        </div>
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title"><i class="ti ti-database text-primary me-2"></i>Vector Search</div>
+                                            <div class="datagrid-content">FAISS-powered semantic document retrieval</div>
+                                        </div>
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title"><i class="ti ti-chart-line text-primary me-2"></i>Monitoring</div>
+                                            <div class="datagrid-content">Prometheus metrics for observability</div>
+                                        </div>
+                                        <div class="datagrid-item">
+                                            <div class="datagrid-title"><i class="ti ti-shield-check text-primary me-2"></i>Production Ready</div>
+                                            <div class="datagrid-content">Docker containers with health checks</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><h3 class="card-title">How It Works</h3></div>
+                                <div class="card-body">
+                                    <div class="steps steps-vertical">
+                                        <div class="step-item active">
+                                            <div class="h4 m-0">User Query</div>
+                                            <div class="text-muted">User submits a question through the chat interface</div>
+                                        </div>
+                                        <div class="step-item active">
+                                            <div class="h4 m-0">Agent Reasoning</div>
+                                            <div class="text-muted">ReAct agent analyzes the query and plans actions</div>
+                                        </div>
+                                        <div class="step-item active">
+                                            <div class="h4 m-0">Tool Selection</div>
+                                            <div class="text-muted">Agent intelligently selects appropriate tools</div>
+                                        </div>
+                                        <div class="step-item active">
+                                            <div class="h4 m-0">Information Retrieval</div>
+                                            <div class="text-muted">Tools fetch relevant information from various sources</div>
+                                        </div>
+                                        <div class="step-item active">
+                                            <div class="h4 m-0">Response Generation</div>
+                                            <div class="text-muted">LLM synthesizes a comprehensive answer</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-header"><h3 class="card-title">Technical Stack</h3></div>
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <h4>Backend</h4>
+                                            <ul class="list-unstyled space-y">
+                                                <li><span class="badge bg-primary-lt">Python 3.12</span> Modern Python runtime</li>
+                                                <li><span class="badge bg-primary-lt">FastAPI</span> High-performance async web framework</li>
+                                                <li><span class="badge bg-primary-lt">LangChain</span> LLM application framework</li>
+                                                <li><span class="badge bg-primary-lt">LangGraph</span> Agent orchestration</li>
+                                                <li><span class="badge bg-primary-lt">OpenAI GPT-4</span> Large language model</li>
+                                                <li><span class="badge bg-primary-lt">FAISS</span> Vector similarity search</li>
+                                                <li><span class="badge bg-primary-lt">Prometheus</span> Metrics and monitoring</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h4>Frontend</h4>
+                                            <ul class="list-unstyled space-y">
+                                                <li><span class="badge bg-primary-lt">Node.js</span> JavaScript runtime</li>
+                                                <li><span class="badge bg-primary-lt">Express</span> Web application framework</li>
+                                                <li><span class="badge bg-primary-lt">Vanilla JS</span> Pure JavaScript, no frameworks</li>
+                                                <li><span class="badge bg-primary-lt">Tabler</span> Professional UI template</li>
+                                                <li><span class="badge bg-primary-lt">WebSocket</span> Real-time communication</li>
+                                                <li><span class="badge bg-primary-lt">LocalStorage</span> Client-side persistence</li>
+                                                <li><span class="badge bg-primary-lt">Docker</span> Containerization</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-header"><h3 class="card-title">Use Cases</h3></div>
+                                <div class="card-body">
+                                    <div class="row g-3">
+                                        <div class="col-md-4">
+                                            <div class="card card-sm">
+                                                <div class="card-body">
+                                                    <div class="text-primary mb-2"><i class="ti ti-search fs-1"></i></div>
+                                                    <h4>Research Assistant</h4>
+                                                    <p class="text-muted">Gather information from multiple sources including academic papers, web searches, and curated documents.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="card card-sm">
+                                                <div class="card-body">
+                                                    <div class="text-primary mb-2"><i class="ti ti-school fs-1"></i></div>
+                                                    <h4>Learning Platform</h4>
+                                                    <p class="text-muted">Interactive learning with access to educational resources, explanations, and verified information.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="card card-sm">
+                                                <div class="card-body">
+                                                    <div class="text-primary mb-2"><i class="ti ti-businessplan fs-1"></i></div>
+                                                    <h4>Knowledge Base</h4>
+                                                    <p class="text-muted">Enterprise knowledge management with intelligent retrieval from internal documentation.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="footer footer-transparent d-print-none mt-auto">
+                <div class="container-xl">
+                    <div class="row text-center align-items-center">
+                        <div class="col-12 col-lg-auto mt-3 mt-lg-0">
+                            <ul class="list-inline list-inline-dots mb-0">
+                                <li class="list-inline-item">Copyright &copy; 2025 Agentic RAG</li>
+                                <li class="list-inline-item"><a href="https://github.com" class="link-secondary" target="_blank"><i class="ti ti-brand-github icon"></i> GitHub</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+</body>
+</html>

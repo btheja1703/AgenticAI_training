@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Agentic RAG</title>
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" rel="stylesheet">
+    <link href="/css/custom.css" rel="stylesheet">
+</head>
+<body>
+    <div class="page">
+        <header class="navbar navbar-expand-md navbar-dark bg-primary d-print-none">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <h1 class="navbar-brand navbar-brand-autodark d-none-navbar-horizontal pe-0 pe-md-3">
+                    <a href="/"><i class="ti ti-brain icon me-2"></i>Agentic RAG</a>
+                </h1>
+                <div class="navbar-nav flex-row order-md-last">
+                    <button class="btn btn-white btn-sm me-2" id="settingsBtn">
+                        <i class="ti ti-settings icon me-1"></i>Settings
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbar-menu">
+                    <div class="d-flex flex-column flex-md-row flex-fill align-items-stretch align-items-md-center">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a class="nav-link" href="/"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-home icon"></i></span><span class="nav-link-title">Home</span></a></li>
+                            <li class="nav-item"><a class="nav-link" href="/about"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-info-circle icon"></i></span><span class="nav-link-title">About Us</span></a></li>
+                            <li class="nav-item active"><a class="nav-link" href="/chat"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-message-circle icon"></i></span><span class="nav-link-title">Chat</span></a></li>
+                            <li class="nav-item"><a class="nav-link" href="/contact"><span class="nav-link-icon d-md-none d-lg-inline-block"><i class="ti ti-mail icon"></i></span><span class="nav-link-title">Contact</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="page-wrapper">
+            <div class="page-body">
+                <div class="container-fluid">
+                    <div class="row">
+                        <!-- Conversation List -->
+                        <div class="col-md-3 col-lg-2">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3 class="card-title">Conversations</h3>
+                                    <div class="card-actions">
+                                        <button class="btn btn-primary btn-sm" id="newConversationBtn" title="New Conversation">
+                                            <i class="ti ti-plus icon"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="list-group list-group-flush conversation-list" id="conversationList">
+                                    <!-- Conversations will be loaded here -->
+                                </div>
+                                <div class="card-footer">
+                                    <button class="btn btn-ghost-danger btn-sm w-100" id="clearAllBtn">
+                                        <i class="ti ti-trash icon me-1"></i>Clear All
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Chat Area -->
+                        <div class="col-md-9 col-lg-10">
+                            <div class="card chat-container">
+                                <div class="card-header">
+                                    <h3 class="card-title">
+                                        <i class="ti ti-message-circle text-primary me-2"></i>
+                                        Chat with Agentic RAG
+                                    </h3>
+                                </div>
+                                
+                                <!-- Messages -->
+                                <div class="chat-messages" id="chatMessages">
+                                    <div class="empty-state">
+                                        <i class="ti ti-message-circle"></i>
+                                        <p>Start a conversation by typing a message below</p>
+                                    </div>
+                                </div>
+
+                                <!-- Input Area -->
+                                <div class="chat-input-container">
+                                    <div class="input-group">
+                                        <textarea 
+                                            class="form-control" 
+                                            id="messageInput" 
+                                            placeholder="Type your message..." 
+                                            rows="2"
+                                            style="resize: none;"></textarea>
+                                        <button class="btn btn-primary" type="button" id="sendBtn">
+                                            <i class="ti ti-send icon"></i>
+                                        </button>
+                                    </div>
+                                    <div class="mt-2">
+                                        <small class="text-muted">
+                                            <i class="ti ti-info-circle icon"></i>
+                                            Press Enter to send, Shift+Enter for new line
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal modal-blur fade" id="settingsModal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Settings</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">System Message</label>
+                        <textarea 
+                            class="form-control" 
+                            id="systemMessage" 
+                            rows="4" 
+                            placeholder="Optional system message to guide the agent's behavior..."></textarea>
+                        <small class="form-hint">
+                            Provide instructions to customize the agent's responses (e.g., "You are a helpful technical assistant")
+                        </small>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" id="streamingToggle">
+                            <span class="form-check-label">Enable Real-time Streaming</span>
+                        </label>
+                        <small class="form-hint d-block mt-1">
+                            When enabled, responses will stream in real-time via WebSocket. Otherwise, complete responses are returned.
+                        </small>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-link link-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" id="saveSettingsBtn">Save Settings</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script src="/js/storage.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/chat.js"></script>
+    
+    <!-- Modal close handlers -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Handle modal close buttons
+            document.querySelectorAll('[data-bs-dismiss="modal"]').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const modal = this.closest('.modal');
+                    modal.classList.remove('show');
+                    modal.style.display = 'none';
+                    document.body.classList.remove('modal-open');
+                    const backdrop = document.querySelector('.modal-backdrop');
+                    if (backdrop) backdrop.remove();
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+.pytest_cache
+.coverage
+htmlcov
+
+# Virtual environments
+env
+venv
+ENV
+env.bak
+venv.bak
+
+# IDEs
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Documentation
+*.md
+!README.md
+ARCHITECTURE.md
+
+# Environment files (should be in .env.docker)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs
+log
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Testing
+tests
+test
+*.test.py
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+experiments
+main.py
+data
+temp
+tmp
