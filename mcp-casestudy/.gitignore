@@ -1,0 +1,43 @@
+# Exclude Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Exclude SQLite databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+db/
+
+# Exclude environment files
+.env
+
+# Exclude logs
+*.log
+logs/
+
+# Exclude logs
+*.log
+
+# Exclude virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Exclude IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Exclude OS files
+.DS_Store
+Thumbs.db
+
+# Exclude distribution files
+dist/
+build/
+*.egg-info/
